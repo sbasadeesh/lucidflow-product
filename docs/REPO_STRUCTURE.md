@@ -31,11 +31,11 @@ Production layout for LucidFlow (branch `refactor/repo-structure`). Runtime outp
 | `backend/src/config/` | Central paths and engine configuration |
 | `backend/src/capture/` | Browser automation, stabilizer, script runner, scan persistence helpers |
 | `backend/src/modules/domEvidence/` | Optional DOM/style evidence prototype |
-| `backend/src/modules/security-guard/` | Payment/auth guard checks |
+| `backend/src/modules/securityGuard/` | Payment/auth guard checks |
 | `backend/src/modules/stateFingerprinter/` | State fingerprinting |
 | `backend/src/modules/actionJournal/` | Action journal |
 | `backend/src/modules/overlayObservation/` | Overlay recurrence observation (off by default) |
-| `backend/src/modules/context_analyzer/` | Context matrix analysis |
+| `backend/src/modules/contextAnalyzer/` | Context matrix analysis |
 | `backend/src/modules/provenance/` | Provenance metadata + temp cleanup (was `Provenance & cleanUp`) |
 | `frontend/` | Operator UI, Vitest component tests |
 | `packages/schema-contract/` | Shared payload schema and Python contract tests |
@@ -75,3 +75,4 @@ pytest -q
 ## Generated / ignored paths
 
 `.gitignore` includes: `node_modules/`, `dist/`, `.env`, `scans/`, `screenshots/`, `scripts/`, `__pycache__/`, `*.pyc`, `.pytest_cache/`, plus frontend `node_modules` and build output under `frontend/dist/`.
+

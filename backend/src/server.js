@@ -1,4 +1,4 @@
-const express = require("express");
+﻿const express = require("express");
 const cors = require("cors");
 const { chromium } = require("playwright");
 const path = require("path");
@@ -25,13 +25,13 @@ const {
 const stabilizerConfig = require("./config/stabilizer.config");
 const { runStateScript, parseScript, ScriptError } = require("./capture/stateScriptRunner");
 const stateScriptConfig = require("./config/stateScript.config");
-const { checkSecurityGuards } = require("./modules/security-guard/securityGuard");
+const { checkSecurityGuards } = require("./modules/securityGuard/securityGuard");
 // [E2-09, proposed contract] read-only overlay recurrence observation; off by default,
 // stdout diagnostics only (docs/overlay-recurrence-observation.md)
 const overlayObservationConfig = require("./modules/overlayObservation/overlayObservation.config");
 const { createOverlayObserver, formatDiagnostics } = require("./modules/overlayObservation/overlayObserver");
 const { snapshotOverlays, identifyTarget } = require("./modules/overlayObservation/overlaySnapshot");
-const { analyzeContexts } = require("./modules/context_analyzer/context_analyzer");
+const { analyzeContexts } = require("./modules/contextAnalyzer/contextAnalyzer");
 // [E2-02] DOM/style evidence prototype: allowlisted structural/style JSON (off by default)
 const domEvidence = (() => {
     try { return require("./modules/domEvidence/domEvidence"); } catch { return null; }
