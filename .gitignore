@@ -11,3 +11,6 @@ __pycache__/
 .worktrees/
 /snapshots/*
 !/snapshots/.gitkeep
+
+restructure-logs/
+final-test-output.txt
