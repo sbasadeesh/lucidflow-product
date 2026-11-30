@@ -8,3 +8,9 @@ scripts/
 __pycache__/
 *.pyc
 .pytest_cache/
+.worktrees/
+/snapshots/*
+!/snapshots/.gitkeep
+
+restructure-logs/
+final-test-output.txt

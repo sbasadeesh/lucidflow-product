@@ -2,7 +2,7 @@ const test = require("node:test");
 const assert = require("node:assert/strict");
 const http = require("http");
 const { chromium } = require("playwright");
-const { checkSecurityGuards } = require("../../../backend/src/modules/security-guard/securityGuard");
+const { checkSecurityGuards } = require("../../../backend/src/modules/securityGuard/securityGuard");
 
 let browser, server, baseUrl;
 
@@ -44,3 +44,4 @@ test("AC1: Login and OTP pages are flagged as AUTH_REQUIRED", async () => {
 
     await context.close();
 });
+

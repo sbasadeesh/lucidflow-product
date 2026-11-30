@@ -1,7 +1,7 @@
 const { describe, it, before, after } = require("node:test");
 const assert = require("node:assert");
 const { chromium } = require("playwright");
-const { analyzeContexts } = require("../../backend/src/modules/context_analyzer/context_analyzer");
+const { analyzeContexts } = require("../../backend/src/modules/contextAnalyzer/contextAnalyzer");
 const { startServers } = require("./fixture");
 
 describe("E2-11: Shadow DOM, iframe, and Canvas Matrix", () => {
@@ -64,3 +64,4 @@ describe("E2-11: Shadow DOM, iframe, and Canvas Matrix", () => {
         assert.deepStrictEqual(JSON.parse(JSON.stringify(matrix1)), JSON.parse(JSON.stringify(matrix2)), "Matrices should match across identical runs");
     });
 });
+
